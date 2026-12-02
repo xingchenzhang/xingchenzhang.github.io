@@ -53,6 +53,14 @@ I also supervise MSc and undergraduate research projects each year. Selected cur
 
 - [Kazybek Khairulla](https://www.linkedin.com/in/kazybek-khairulla/)
 
+- Oliver Methold
+
+- Max Read
+
+- Pyae Thaw
+
+- Darsshan Palaram
+
 ## Selected Alumni and Former Students
 
 My students have pursued diverse career paths: some have become faculty members at Chinese universities, others have joined leading companies like Google and Bosch, while others have continued their academic journey by pursuing PhDs at prestigious universities.
