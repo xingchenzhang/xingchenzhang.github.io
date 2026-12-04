@@ -6,7 +6,13 @@ author_profile: true
 ---
 {% include base_path %}
 
+NOTE: Currently there are no vacancies in my group. 
+
+<!-- 
+
 If you are interested in joining my group at the University of Exeter as a PhD student, or if you wish to apply for postdoctoral fellowships (e.g., MSCA Postdoctoral Fellowships), please email me your CV (**Please DO NOT send me a very long email!**).
+
+-->
 
 Postdoc Opportunities
 -------------
@@ -21,7 +27,9 @@ Postdoc Opportunities
 PhD Opportunities
 ----------
 
+<!-- 
 Currently I don't have funding for PhD students. 
+-->
 
 NOTE: I **<span style="color: red;"> DO NOT</span>** accept visiting PhD students. 
 
