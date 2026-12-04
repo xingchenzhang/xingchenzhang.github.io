@@ -48,7 +48,7 @@ You're welcome to submit your manuscript to the following journals and special i
 
 - **Virtual Reality & Intelligent Hardware** Special Issue on **Embodied Intelligence: Bringing Disciplines Through System Integration**. Submission deadline: 31 December 2026 [[Details]](https://www.keaipublishing.com/en/journals/virtual-reality-and-intelligent-hardware/call-for-papers/special-issue-on-embodied-intelligence-bridging-disciplines-through-system-integration/)
 
-- **IEEE Journal of Selected Topics in Applied Earth Observations and Remote Sensing** Special Issue: Advances in Multimodal Image Fusion and Downstream Tasks for Remote Sensing Applications. Submission deadline: June 30 2027. [Details] (https://www.grss-ieee.org/wp-content/uploads/2026/11/JSTARS_CfP_Advances-in-Multimodal-Image-Fusion.pdf).
+- **IEEE Journal of Selected Topics in Applied Earth Observations and Remote Sensing** Special Issue: Advances in Multimodal Image Fusion and Downstream Tasks for Remote Sensing Applications. Submission deadline: June 30 2027. [Details](https://www.grss-ieee.org/wp-content/uploads/2026/11/JSTARS_CfP_Advances-in-Multimodal-Image-Fusion.pdf).
 
 
 News
