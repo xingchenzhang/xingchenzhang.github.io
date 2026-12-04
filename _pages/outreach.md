@@ -1,6 +1,6 @@
 ---
 layout: archive
-title: "Public engagement, Outreach, and Open Days"
+title: "Public Engagement, Outreach, and Open Days"
 permalink: /outreach/
 author_profile: true
 ---
@@ -9,6 +9,10 @@ author_profile: true
 **At University of Exeter**
 
 - 13 Oct 2026, Robotics demo, High School "Saint Joseph" Visit
+
+<div style="display: flex; justify-content: center;">
+  <img src="/images/outreach/20261013.JPG" alt="image1" width="400" style="margin-right: 10px;">
+</div>
 
 - 14th/21st/28th March 2026, Robot dog demo, Offer Holders Visit Day
 
