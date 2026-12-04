@@ -6,7 +6,14 @@ author_profile: true
 ---
 {% include base_path %}
 
-**At University of Exeter**
+> *“Not explaining science seems to me perverse. When you're in love, you want to tell the world.”*
+>
+> — Carl Sagan
+
+I am passionate about sharing my enthusiasm for science and technology with the wider public, particularly in artificial intelligence, computer vision, and robotics. I believe that science should be accessible to everyone.
+
+
+**At the University of Exeter**
 
 - 13 Oct 2026, Robotics demo, High School "Saint Joseph" Visit
 
