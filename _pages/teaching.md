@@ -15,6 +15,10 @@ I enjoy seeing students improve through my teaching. As Mencius the philosopher 
 
 - I am a **<span style="color: red;">Fellow of the Higher Education Academy (FHEA)</span>**.
 
+**Teaching award**
+
+- **<span style="color: red;">Supervisor of the Year Award (UG)</span>**, University of Exeter, 2026.
+
 
 **At University of Exeter**
 
@@ -33,7 +37,7 @@ I enjoy seeing students improve through my teaching. As Mencius the philosopher 
 
 - **Project Supervisor**, ECM3401, BSc Projects (2024- ) 
 
-- **Project Supervisor**, COMM514 and COMM424DA, MSc Projects (2024 - )
+- **Project Supervisor**, COMM514 and COMM424DA, MSc Projects (2024- )
 
 - **Module Moderator**,  ECM3428, Algorithms That Changed The World (2024- ) 
 
