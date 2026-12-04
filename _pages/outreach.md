@@ -12,7 +12,12 @@ author_profile: true
 
 I am passionate about sharing my enthusiasm for science and technology with the wider public, particularly in artificial intelligence, computer vision, and robotics. I believe that science should be accessible to everyone.
 
-**At the University of Exeter**
+**[University of Exeter](#at-the-university-of-exeter)** |
+**[Imperial College London](#at-imperial-college-london)** |
+**[External Engagement and Outreach](#external-engagement-and-outreach)**
+
+
+## At the University of Exeter
 
 - 13 Oct 2026, Robotics demo, High School "Saint Joseph" Visit
 
@@ -50,7 +55,7 @@ I am passionate about sharing my enthusiasm for science and technology with the 
   <img src="/images/outreach/openday-1.JPG" alt="image1" width="400">
 </div>
 
-**At Imperial College London**
+## At Imperial College London
 
 - July 2023, **Unusual Cameras**, Faculty of Engineering "Bring Your Child to Work Day". 
 	- It was a very nice experience to show EEE kids what we are doing at the Personal Robotics Lab at the Faculty of Engineering's "Bring Your Child to Work Day"! In particular, I showcased the Unusual Cameras (thermal camera, event camera) of our lab. [[Imperial News]](https://www.imperial.ac.uk/news/246594/cool-exciting-place-work-families-agree/).
@@ -68,7 +73,7 @@ I am passionate about sharing my enthusiasm for science and technology with the 
 </div>
 
 
-**External Engagement and Outreach**
+## External Engagement and Outreach
 
 - 13th December 2024, **How AI is changing my job**, at the “Around the World Webinar” organised by the Artificial Intelligence General Interest Group (AI GIG) of the Marie Curie Alumni Association (MCAA).
 
