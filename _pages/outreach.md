@@ -12,7 +12,6 @@ author_profile: true
 
 I am passionate about sharing my enthusiasm for science and technology with the wider public, particularly in artificial intelligence, computer vision, and robotics. I believe that science should be accessible to everyone.
 
-
 **At the University of Exeter**
 
 - 13 Oct 2026, Robotics demo, High School "Saint Joseph" Visit
@@ -39,23 +38,14 @@ I am passionate about sharing my enthusiasm for science and technology with the 
   <img src="/images/outreach/ohvd2.JPG" alt="image1" width="400">
 </div>
 
-- 13th December 2024, **How AI is changing my job** at the "Around The World Webinar" of the MCAA AI GIG (Marie Curie Alumni Association Artificial Intelligence General Interest Group)
-
-- 30th November 2024, **AI roundtable discussion** at the [Outstanding Young Scholars Society UK](https://www.oyss.org.uk/) Annual Meeting, London. It was a great experience to talk about AI with Dr. Zhu Li from Imperial College, Dr. Yu Guan from Warwick University, and Dr. Yunpeng Li from KCL.
-
-<div style="display: flex; justify-content: center;">
-  <img src="/images/outreach/ai-roundtable-1.png" alt="image1" width="400" style="margin-right: 10px;">
-  <img src="/images/outreach/ai-roundtable-2.png" alt="image1" width="400">
-</div>
-
-- 26th October 2024, Robot dog demos, Open Day
+- 26th October 2024, Robot dog demos, University Open Day
 
 <div style="display: flex; justify-content: center;">
   <img src="/images/outreach/openday2-1.jpg" alt="image1" width="400" style="margin-right: 10px;">
   <img src="/images/outreach/openday2-2.jpg" alt="image1" width="400">
 </div>
 
-- 5th October 2024, Research Talk: Human-Centered Computer Vision: From Unimodal to Multimodal, Open Day
+- 5th October 2024, Research Talk: Human-Centered Computer Vision: From Unimodal to Multimodal, University Open Day
 <div style="display: flex; justify-content: center;">
   <img src="/images/outreach/openday-1.JPG" alt="image1" width="400">
 </div>
@@ -75,4 +65,16 @@ I am passionate about sharing my enthusiasm for science and technology with the 
 <div style="display: flex; justify-content: center;">
   <img src="/images/outreach/Great-exhibition-festival-2023.jpg" alt="image1" width="400" style="margin-right: 10px;">
   <img src="/images/outreach/Great-exhibition-festival-2023-3.jpg" alt="image3" width="400">
+</div>
+
+
+**External Engagement and Outreach**
+
+- 13th December 2024, **How AI is changing my job**, at the “Around the World Webinar” organised by the Artificial Intelligence General Interest Group (AI GIG) of the Marie Curie Alumni Association (MCAA).
+
+- 30th November 2024, **AI Roundtable Discussion**, at the [Outstanding Young Scholars Society UK](https://www.oyss.org.uk/) Annual Meeting, London. It was a great pleasure to discuss AI with Dr. Zhu Li (Imperial College London), Dr. Yu Guan (University of Warwick), and Dr. Yunpeng Li (King's College London).
+
+<div style="display: flex; justify-content: center;">
+  <img src="/images/outreach/ai-roundtable-1.png" alt="image1" width="400" style="margin-right: 10px;">
+  <img src="/images/outreach/ai-roundtable-2.png" alt="image1" width="400">
 </div>
