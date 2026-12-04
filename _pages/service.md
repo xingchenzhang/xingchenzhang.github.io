@@ -9,11 +9,14 @@ author_profile: true
 
 **Service at the University of Exeter**
 
-- Deputy Director of Business Engagement and Innovation, Department of Computer Science, University of Exeter
+- Deputy Director of Business Engagement and Innovation, Department of Computer Science
+
+- Director, the Fusion Intelligence Laboratory, Department of Computer Science
 
 **Service at other organizations**
 
 - Core member, UKRI AIRR User Advisory Group 
+- Member, UKRI Talent Peer Review College
 - Executive Committee Member, the UK Huazhong University of Science and Technology Alumni Association
 - Executive Committee Member, the UK Shanghai Jiao Tong University Alumni Association
 
@@ -34,7 +37,7 @@ author_profile: true
   <img src="/images/service/bmvc2025.JPG" alt="image2" width="400">
 </div>
 
-**Reviewer for grants (as a member of the UKRI Talent Peer Review College)**
+**Reviewer for grants**
 
 - UKRI Future Leaders Fellowship
 
@@ -45,6 +48,8 @@ author_profile: true
 - EPSRC Standard Research Grant 
 
 - EPSRC working with Overseas Scientists
+
+- UKRI Next generation artificial intelligence (AI): explainable AI
 
 **Editorial boards**
 
@@ -119,6 +124,8 @@ author_profile: true
 - Conference on Neural Information Processing Systems (NeurIPS) 
 
 - International Conference on Learning Representations (ICLR)
+
+- International Conference on Machine Learning (ICML) 
 
 - AAAI Conference on Artificial Intelligence (AAAI)
 
