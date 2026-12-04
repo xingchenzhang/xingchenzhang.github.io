@@ -11,9 +11,6 @@ If you are interested in joining my group at the University of Exeter as a PhD s
 Postdoc Opportunities
 -------------
 
-**Open opportunities**
-
-
 **Other opportunities**
 
 - [[MSCA Postdoctoral Fellowships]](https://marie-sklodowska-curie-actions.ec.europa.eu/actions/postdoctoral-fellowships). The application in 2026 is **now closed**. 
@@ -24,15 +21,14 @@ Postdoc Opportunities
 PhD Opportunities
 ----------
 
+Currently I don't have funding for PhD students. 
+
 NOTE: I **<span style="color: red;"> DO NOT</span>** accept visiting PhD students. 
 
-Unfortunately, I currently only have PhD funding available through the CSC scholarship scheme for Chinese students. If you are not eligible for this scholarship, please do not contact me regarding PhD opportunities.
-
-**Open opportunities**
-
-- [[Exeter-CSC PhD studentship (Chinese students only)]](https://www.exeter.ac.uk/study/pg-research/csc-scholarships/): Please contact me if you are interested in applying for a CSC scholarship.
-
 **Other PhD opportunities**
+
+- [[Exeter-CSC PhD studentship (Chinese students only)]](https://www.exeter.ac.uk/study/pg-research/csc-scholarships/): **Application closed.**
+
 
 - [[Commonwealth PhD Scholarships]](https://cscuk.fcdo.gov.uk/scholarships/commonwealth-phd-scholarships-for-least-developed-countries-and-vulnerable-states/): Commonwealth PhD Scholarships are for applicants from least developed countries and vulnerable states, as classified by the OECD Development Assistance Committee (DAC), in the Commonwealth, for full-time doctoral study at a UK university. The application for the 2027/28 academic year is **closed**.
 
