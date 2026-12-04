@@ -26,11 +26,12 @@ author_profile: true
 
 - Lead organizer, BMVC2025 Workshop: "DIFA: Deep Learning-based Information Fusion and Its Applications"  [[workshop website]](https://difa2025-bmvc.github.io/)
 
-- Organizer, Exeter Computer Vision Workshop: PhD Research Talks
-
-- Organizer, The 1st Exeter Computer Vision Workshop
+- Organizer, Exeter Computer Vision Workshop: PhD Research Talks, 2025
 
 - Lead organizer, BMVC2024 Workshop: "DIFA: Deep Learning-based Image Fusion and Its Applications" [[Workshop website]](https://difa2024.github.io/)
+
+- Organizer, The 1st Exeter Computer Vision Workshop, 2024
+
 
 <div style="display: flex; justify-content: center;">
   <img src="/images/service/bmvc2024-2.JPG" alt="image1" width="400" style="margin-right: 10px;">
