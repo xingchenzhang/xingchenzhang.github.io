@@ -8,7 +8,7 @@ author_profile: true
 
 ## Current Vacancies
 
-Currently there are no vacancies in my group. 
+Currently there are no vacancies in my group. NOTE: I am not currently accepting visiting PhD students.
 
 <!-- 
 
@@ -16,24 +16,20 @@ If you are interested in joining my group at the University of Exeter as a PhD s
 
 -->
 
-## Postdoc Opportunities
+## Potential Funding Opportunities
 
-### Other opportunities
+### Postdoc Opportunities
 
 - [[MSCA Postdoctoral Fellowships]](https://marie-sklodowska-curie-actions.ec.europa.eu/actions/postdoctoral-fellowships). The application in 2026 is **now closed**. 
 
 - [Newton International Fellowship](Newton International Fellowship). The application in 2026 is **now closed**. 
 
 
-## PhD Opportunities
+### PhD Opportunities
 
 <!-- 
 Currently I don't have funding for PhD students. 
 -->
-
-NOTE: I am not currently accepting visiting PhD students.
-
-### Other PhD opportunities
 
 - [[Exeter-CSC PhD studentship (Chinese students only)]](https://www.exeter.ac.uk/study/pg-research/csc-scholarships/): **Application closed.**
 
@@ -50,7 +46,7 @@ NOTE: I am not currently accepting visiting PhD students.
 
 - [[University of Exeter PhD Scholarships for Black British Researchers]](https://www.exeter.ac.uk/study/pg-research/funding/phdfunding/black-british/): This programme offers 4-year fully-funded PhD studentships to support Black British researchers. The application for the 2025/26 academic year **is now closed**. 
 
-### Entry requirements
+### Entry requirements for PhD students
 
 You should have obtained, or be about to obtain, a First or Upper Second Class UK Honours degree, or the equivalent qualifications gained outside the UK, in an appropriate area of science, engineering or technology.  Applicants with a Lower Second Class degree will be considered if they also have Masters degree or have significant relevant non-academic experience.
 
