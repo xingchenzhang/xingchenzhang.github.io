@@ -15,7 +15,7 @@ author_profile: true
 
 - **<span style="color: red;">Supervisor of the Year Award (UG)</span>**, University of Exeter, 2026.
 
-**At University of Exeter**
+**At the University of Exeter**
 
 - **Module lead and Lecturer**, COMM042 and COMM042J (2025- ), Introduction to Computer Vision. This is a module for MSc students. This module was developed from scratch. Accelerate Module Score from students: **4.54/5**. 
 
