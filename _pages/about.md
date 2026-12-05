@@ -30,9 +30,9 @@ My research is centred on **Fusion Intelligence**: developing intelligent system
 
 Specifically, my research areas include:
 
-- Multimodal Learning and Image Fusion     
+- Multimodal Learning and Information Fusion     
 - Robotics and Embodied Intelligence  
-- Human-Centered Computer Vision  
+- Human-Centered AI
 - Trustworthy and Responsible AI
 - AI for Healthcare  
 

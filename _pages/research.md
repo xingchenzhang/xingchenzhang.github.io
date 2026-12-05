@@ -32,9 +32,9 @@ Research areas
 ----
 Under the vision of Fusion Intelligence, my research spans five closely connected directions:
 
-- [Multimodal Learning and Image Fusion](#multimodal-learning-and-image-fusion)  
+- [Multimodal Learning and Information Fusion](#multimodal-learning-and-image-fusion)  
 - [Robotics and Embodied Intelligence](#robotics-and-embodied-intelligence)  
-- [Human-Centered Computer Vision](#human-centered-computer-vision)  
+- [Human-Centered AI](#human-centered-AI)  
 - [Trustworthy and Responsible AI](#trustworthy-and-responsible-ai)  
 - [AI for Healthcare](#ai-for-healthcare)  
 
@@ -86,7 +86,7 @@ Related publications:
 
 1. Q. Liu, N. Wang, Z. Zhao, **X. Zhang***. ActiveReID: Target-Conditioned Active Viewpoint Optimization for Mobile Robot Person Re-Identification. IEEE Robotics and Automation Letters, 2026.
 
-<h2 id="human-centered-computer-vision">3. Human-Centered Computer Vision</h2>
+<h2 id="human-centered-AI">3. Human-Centered AI</h2>
 Human-centered computer vision focuses on developing AI systems that can understand, predict, and assist human behaviour in real-world environments. My research in this area has mainly explored pedestrian perception, including pedestrian trajectory prediction, crossing intention prediction, and pedestrian tracking. These studies aim to improve the ability of intelligent systems to understand people’s movements, intentions, and interactions with the surrounding environment, contributing to my broader goal of developing AI technologies that can assist humans and support safer, more intelligent real-world systems.
 
 <h3>(1) Pedestrian Trajectory Prediction</h3>
