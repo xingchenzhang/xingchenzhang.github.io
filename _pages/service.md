@@ -62,8 +62,6 @@ author_profile: true
 ## Peer Review Activities
 ### Selected Journals
 - IEEE Transactions on Pattern Analysis and Machine Intelligence
-- International Journal of Computer Vision    
-- IEEE Transactions on Pattern Analysis and Machine Intelligence
 - International Journal of Computer Vision
 - IEEE Transactions on Image Processing
 - IEEE Transactions on Neural Networks and Learning Systems
