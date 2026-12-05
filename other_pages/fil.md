@@ -244,10 +244,10 @@ FIL's research covers the following closely connected topics:
           <img src="/images/people/Yanlong.jpg" alt="Yanlong Meng">
           <div><strong>Yanlong Meng</strong></div>
           <div>Funded by UQEX Joint PhD studentship</div>
-          <div>2025-</div>
+          <div>2026-</div>
       </div>
       <div class="lab-person">
-          <img src="/images/people/Yuan.png" alt="Yuan Gap">
+          <img src="/images/people/Yuan.png" alt="Yuan Gao">
           <div><strong>Yuan Gao</strong></div>
           <div>Funded by CSC PhD studentship</div>
           <div>2026-</div>
