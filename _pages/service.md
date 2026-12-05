@@ -1,58 +1,57 @@
 ---
 layout: archive
-title: "Professional Services and Membership"
+title: "Academic Leadership and Professional Service"
 permalink: /services/
 author_profile: true
 ---
 {% include base_path %}
 
 
-**Service at the University of Exeter**
+## Academic Leadership
 
-- Deputy Director of Business Engagement and Innovation, Department of Computer Science
+- Deputy Director of Business Engagement and Innovation,
+  Department of Computer Science, University of Exeter
+  (September 2024 – Present)
+- Founder and Director of the Fusion Intelligence Laboratory,
+  University of Exeter (April 2024 – Present)
 
-- Director, the Fusion Intelligence Laboratory, Department of Computer Science
+## National Research Advisory and Grant Review
+### Research Advisory Roles
 
-**Service at other organizations**
+- Core Member, UKRI AIRR User Advisory Group (UAG)
 
-- Core member, UKRI AIRR User Advisory Group 
+### Grant Review
+
 - Member, UKRI Talent Peer Review College
-- Executive Committee Member, the UK Huazhong University of Science and Technology Alumni Association
-- Executive Committee Member, the UK Shanghai Jiao Tong University Alumni Association
 
-**Organizer for Workshops**
+- Reviewer for
+  - UKRI Future Leaders Fellowships
+  - EPSRC New Investigator Award  
+  - EPSRC Open Fellowship
+  - EPSRC Standard Research Grant
+  - EPSRC Working with Overseas Scientists
+  - UKRI Next Generation Artificial Intelligence (AI): Explainable AI
 
-- Co-organizer, ICRA2026 Workshop: Workshop on Pedestrian Behavior Prediction. [[Workshop website]](https://workshop-pbp2026.github.io/)
+## Conference and Workshop Organization
 
-- Lead organizer, BMVC2025 Workshop: "DIFA: Deep Learning-based Information Fusion and Its Applications"  [[workshop website]](https://difa2025-bmvc.github.io/)
-
+- Co-organizer, ICRA 2026 Workshop on Pedestrian Behavior Prediction. [[Workshop website]](https://workshop-pbp2026.github.io/)
+- Lead Organizer, BMVC 2025 Workshop on Deep Learning-based Information Fusion and Its Applications (DIFA) [[workshop website]](https://difa2025-bmvc.github.io/)
 - Organizer, Exeter Computer Vision Workshop: PhD Research Talks, 2025
-
-- Lead organizer, BMVC2024 Workshop: "DIFA: Deep Learning-based Image Fusion and Its Applications" [[Workshop website]](https://difa2024.github.io/)
-
-- Organizer, The 1st Exeter Computer Vision Workshop, 2024
-
+- Lead Organizer, BMVC 2024 Workshop on Deep Learning-based Image Fusion and Its Applications (DIFA) [[Workshop website]](https://difa2024.github.io/)
+- Organizer, the 1st Exeter Computer Vision Workshop, 2024
 
 <div style="display: flex; justify-content: center;">
   <img src="/images/service/bmvc2024-2.JPG" alt="image1" width="400" style="margin-right: 10px;">
   <img src="/images/service/bmvc2025.JPG" alt="image2" width="400">
 </div>
 
-**Reviewer for grants**
+## Editorial Activities
 
-- UKRI Future Leaders Fellowship
+### Editorial Roles
 
-- EPSRC New Investigator Award
+- Review Editor, Brain Imaging Methods, Frontiers in Neuroscience
 
-- EPSRC Open Fellowship
-
-- EPSRC Standard Research Grant 
-
-- EPSRC working with Overseas Scientists
-
-- UKRI Next generation artificial intelligence (AI): explainable AI
-
-**Editorial boards**
+### Guest Editorships
 
 - Guest Editor, Pattern Recognition (for the Special Issue **[Multimodal Representation Learning Based on Vision Foundation Models](https://www.sciencedirect.com/special-issue/332578/multimodal-representation-learning-based-on-vision-foundation-models)**)
 
@@ -66,82 +65,41 @@ author_profile: true
 
 - Guest Associate Editor, Frontiers in Neurorobotics [[Details]](https://www.frontiersin.org/research-topics/64494/multi-source-and-multi-domain-data-fusion-and-enhancement-methods-evaluation-and-applications)
 
-- Reviewer editor, Brain Imaging Methods, Frontiers in Neuroscience
-
-
-
-
-
-**Reviewer for journals (Selected)**
-
+## Peer Review Activities
+### Selected Journals
 - IEEE Transactions on Pattern Analysis and Machine Intelligence
 
 - International Journal of Computer Vision    
 
+- IEEE Transactions on Pattern Analysis and Machine Intelligence
+- International Journal of Computer Vision
 - IEEE Transactions on Image Processing
-
 - IEEE Transactions on Neural Networks and Learning Systems
-
 - IEEE Transactions on Artificial Intelligence
-
-- IEEE Transactions on Intelligent Transportation Systems 
-
-- IEEE Transactions on Instrumentation & Measurement
-
-- IEEE Transactions on Circuits and Systems for Video Technology
-
-- IEEE Transactions on Multimedia
-
-- IEEE Transactions on Industrial Informatics
-
 - IEEE Robotics and Automation Letters
-
-- IEEE/CAA Journal of Automatica Sinica
-
-- IEEE Signal Processing Letters
-
-- IEEE Multimedia 
-
+- IEEE Transactions on Intelligent Transportation Systems
+- IEEE Transactions on Multimedia
+- IEEE Transactions on Industrial Informatics
 - Information Fusion
-
 - Pattern Recognition
-
-- Pattern Recognition Letters
-
-- Neurocomputing
-
 - Transportation Research Part C
 
+### Selected Conferences
 
-**Reviewer for conferences (Selected)**
+- CVPR
+- ICCV
+- ECCV
+- NeurIPS
+- ICLR
+- ICML
+- AAAI
+- ICRA
+- IROS
+- BMVC
+- ICPR
+- FUSION
 
-
-- IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)
-
-- International Conference on Computer Vision (ICCV) 
-
-- European Conference on Computer Vision (ECCV) 
-
-- Conference on Neural Information Processing Systems (NeurIPS) 
-
-- International Conference on Learning Representations (ICLR)
-
-- International Conference on Machine Learning (ICML) 
-
-- AAAI Conference on Artificial Intelligence (AAAI)
-
-- The British Machine Vision Conference (BMVC)
-
-- International Conference on Robotics and Automation (ICRA) 
-
-- International Conference on Intelligent Robots and Systems (IROS) 
-
-- International Conference on Pattern Recognition (ICPR)
-
-- International Conference on Information Fusion (Fusion)
-
-
-**Professional membership**
+## Professional membership
 
 - Senior Member, IEEE
 
@@ -153,6 +111,10 @@ author_profile: true
 
 - Member, Marie Curie Alumni Association
 
+## Academic Community Service
+
 - Founding Member, Marie Curie Alumni Association Artificial Intelligence Working Group
+- Executive Committee Member, UK Huazhong University of Science and Technology Alumni Association
+- Executive Committee Member, UK Shanghai Jiao Tong University Alumni Association
 
 
