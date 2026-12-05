@@ -9,29 +9,26 @@ author_profile: true
 
 {% include base_path %}
 
-**Teaching qualification**
+**Teaching qualification and award**
 
-- I am a **<span style="color: red;">Fellow of the Higher Education Academy (FHEA)</span>**.
-
-**Teaching award**
+- **<span style="color: red;">Fellow</span>**, the Higher Education Academy (FHEA).
 
 - **<span style="color: red;">Supervisor of the Year Award (UG)</span>**, University of Exeter, 2026.
 
-
 **At University of Exeter**
 
-- **Module lead and Lecturer**, COMM042 and COMM042J (2025- ), Introduction to Computer Vision. This is a module for MSc students. Accelerate Module Score from students: **4.54/5**
+- **Module lead and Lecturer**, COMM042 and COMM042J (2025- ), Introduction to Computer Vision. This is a module for MSc students. This module was developed from scratch. Accelerate Module Score from students: **4.54/5**. 
 
 - **Module lead and Lecturer**, COM2013, Data Science Group Project 2 (2024-2025). This is a module for undergraduate (second year) and graduate students.
 
-- **Lecturer**, COM2017, Introduction to Prompt Engineering (2024-2025; 2025-2026). I taught this module together with Dr. Avon Huxor. This is a module for both BSc and MSc students. Accelerate Module Score from students: **4.46/5**
+- **Lecturer**, COM2017, Introduction to Prompt Engineering (2024-2025; 2025-2026). I taught this module together with Dr. Avon Huxor. This is a module for both BSc and MSc students. This module was developed from scratch. Accelerate Module Score from students: **4.46/5**
 
 <div style="display: flex; justify-content: center;">
   <img src="/images/teaching/teaching-prompt-engineering-1.jpg" alt="image1" width="400" style="margin-right: 10px;">
   <img src="/images/teaching/teaching-prompt-engineering-2.jpg" alt="image2" width="400">
 </div>
 
-- **Lecturer**, COMM109Z, Programming with Python (Online MSc course, 2025-2026). I taught this module together with several colleauges.
+- **Lecturer**, COMM109Z, Programming with Python (Online MSc course, 2025-2026). I taught this module together with several colleauges. This module was developed from scratch.
 
 - **Project Supervisor**, ECM3401, BSc Projects (2024- ) 
 
