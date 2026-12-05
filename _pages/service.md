@@ -15,16 +15,10 @@ author_profile: true
 - Founder and Director of the Fusion Intelligence Laboratory,
   University of Exeter (April 2024 – Present)
 
-## National Research Advisory and Grant Review
-### Research Advisory Roles
-
+## Research Advisory and Grant Review
 - Core Member, UKRI AIRR User Advisory Group (UAG)
-
-### Grant Review
-
 - Member, UKRI Talent Peer Review College
-
-- Reviewer for
+- Grant Reviewer for
   - UKRI Future Leaders Fellowships
   - EPSRC New Investigator Award  
   - EPSRC Open Fellowship
