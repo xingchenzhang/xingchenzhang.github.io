@@ -89,7 +89,7 @@ author_profile: true
 - ICPR
 - FUSION
 
-## Professional membership
+## Professional Membership
 
 - Senior Member, IEEE
 
