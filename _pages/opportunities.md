@@ -31,7 +31,7 @@ If you are interested in joining my group at the University of Exeter as a PhD s
 Currently I don't have funding for PhD students. 
 -->
 
-NOTE: I **<span style="color: red;"> DO NOT</span>** accept visiting PhD students. 
+NOTE: I am not currently accepting visiting PhD students.
 
 ### Other PhD opportunities
 
