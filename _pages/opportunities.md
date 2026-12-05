@@ -6,7 +6,9 @@ author_profile: true
 ---
 {% include base_path %}
 
-NOTE: Currently there are no vacancies in my group. 
+## Current Vacancies
+
+Currently there are no vacancies in my group. 
 
 <!-- 
 
@@ -14,18 +16,16 @@ If you are interested in joining my group at the University of Exeter as a PhD s
 
 -->
 
-Postdoc Opportunities
--------------
+## Postdoc Opportunities
 
-**Other opportunities**
+### Other opportunities
 
 - [[MSCA Postdoctoral Fellowships]](https://marie-sklodowska-curie-actions.ec.europa.eu/actions/postdoctoral-fellowships). The application in 2026 is **now closed**. 
 
 - [Newton International Fellowship](Newton International Fellowship). The application in 2026 is **now closed**. 
 
 
-PhD Opportunities
-----------
+## PhD Opportunities
 
 <!-- 
 Currently I don't have funding for PhD students. 
@@ -33,7 +33,7 @@ Currently I don't have funding for PhD students.
 
 NOTE: I **<span style="color: red;"> DO NOT</span>** accept visiting PhD students. 
 
-**Other PhD opportunities**
+### Other PhD opportunities
 
 - [[Exeter-CSC PhD studentship (Chinese students only)]](https://www.exeter.ac.uk/study/pg-research/csc-scholarships/): **Application closed.**
 
@@ -41,7 +41,7 @@ NOTE: I **<span style="color: red;"> DO NOT</span>** accept visiting PhD student
 - [[Commonwealth PhD Scholarships]](https://cscuk.fcdo.gov.uk/scholarships/commonwealth-phd-scholarships-for-least-developed-countries-and-vulnerable-states/): Commonwealth PhD Scholarships are for applicants from least developed countries and vulnerable states, as classified by the OECD Development Assistance Committee (DAC), in the Commonwealth, for full-time doctoral study at a UK university. The application for the 2027/28 academic year is **closed**.
 
 
-- [[University of Exeter - Paris-Saclay studentships (Double PhD Degrees)]](https://www.exeter.ac.uk/study/pg-research/funding/phdfunding/paris-saclay/): I am looking for candidates for this PhD studentship (international students are eligible). The project title is Multimodal Robot Perception withPersonality-Based Models of Human Decision Making for Efficient Anticipation inPedestrian-Centric Applications. [Prof. Andrew Howes](https://experts.exeter.ac.uk/41016-andrew-howes), our Head of Department, will be the co-supervisor at Exeter. [Dr. Céline Clavel](https://clavelcel.wixsite.com/monsite) and [Prof. Nicolas Sabouret](https://perso.limsi.fr/sabouret/) will be the supervisor at the Université Paris-Saclay. The successful candidate will spend at least one year at the Université Paris-Saclay. Applications must be submitted on the [Paris-Saclay ADUM portal](https://adum.fr/as/ed/voirproposition.pl?site=PSaclay&matricule_prop=70347&langue=en). The application deadline for 2026 September entry is **now closed**. 
+- [[University of Exeter - Paris-Saclay studentships (Double PhD Degrees)]](https://www.exeter.ac.uk/study/pg-research/funding/phdfunding/paris-saclay/): **Application closed**. 
 
 
 - [[QUEX joint PhD studentship]](https://scholarships.uq.edu.au/scholarship/quex-phd-scholarship). The project title is Development and evaluation of a digital human exercise coach. The primary supervisor is [Dr Shelley Keating](https://about.uq.edu.au/experts/12259) from the University of QueensLand. I am the co-supervisor at the University of Exeter. More details about this studentship can be found [here](https://scholarships.uq.edu.au/scholarship/quex-phd-scholarship). The application for **is now closed**.
@@ -50,7 +50,7 @@ NOTE: I **<span style="color: red;"> DO NOT</span>** accept visiting PhD student
 
 - [[University of Exeter PhD Scholarships for Black British Researchers]](https://www.exeter.ac.uk/study/pg-research/funding/phdfunding/black-british/): This programme offers 4-year fully-funded PhD studentships to support Black British researchers. The application for the 2025/26 academic year **is now closed**. 
 
-**Entry requirements**
+### Entry requirements
 
 You should have obtained, or be about to obtain, a First or Upper Second Class UK Honours degree, or the equivalent qualifications gained outside the UK, in an appropriate area of science, engineering or technology.  Applicants with a Lower Second Class degree will be considered if they also have Masters degree or have significant relevant non-academic experience.
 
