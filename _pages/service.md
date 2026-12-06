@@ -11,9 +11,8 @@ author_profile: true
 
 - Deputy Director of Business Engagement and Innovation,
   Department of Computer Science, University of Exeter
-  (September 2024 – Present)
 - Founder and Director of the Fusion Intelligence Laboratory,
-  University of Exeter (April 2024 – Present)
+  University of Exeter
 
 ## Research Advisory and Grant Review
 - Core Member, UKRI AIRR User Advisory Group (UAG)
