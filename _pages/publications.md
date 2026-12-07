@@ -35,7 +35,7 @@ For a full list of my publications, please refer to my [Google Scholar profile](
 Books
 ---------------------
 
-1. **X. Zhang**. Intelligence of Fusion: Deep Learning-based Image Fusion. 2025. This book is available [here](https://xingchenzhang.github.io/imagefusionbook/).  
+1. **X. Zhang**. Intelligence of Fusion: Deep Learning-based Image Fusion. 2025. This book is available [here](https://xingchenzhang.github.io/imagefusionbook/).  (Open-access monograph in Chinese with English abstract and table of contents; over 630 downloads; DOI: 10.5281/zenodo.17808948)
 
 2. G. Xiao, D.P. Bavirisetti , G. Liu , **X. Zhang**, [Image Fusion](https://link.springer.com/book/10.1007/978-981-15-4867-3), Springer Nature Singapore and Shanghai Jiao Tong University Press, 2020. 
 
