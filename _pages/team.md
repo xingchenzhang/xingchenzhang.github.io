@@ -10,7 +10,7 @@ author_profile: true
 
 I have supervised and co-supervised students at various universities and continue to do so in my current role. I deeply enjoy supporting students' growth and development through my supervision. As Mencius the philosopher said, **attracting talented individuals from all over the world and educating them is one of the greatest joys in life.**
 
-- 2026: Awarded the **<span style="color: #C0392B;"> Supervisor of the Year Award</span>**, University of Exeter.
+- 2026: Awarded the **<span style="color: red;"> Supervisor of the Year Award</span>**, University of Exeter.
 
 - 2026: PhD student Zixian Zhao received the **Dean of Postgraduate Research’s Commendation for Excellence in Academic Citizenship**.
 
@@ -18,7 +18,7 @@ I have supervised and co-supervised students at various universities and continu
 
 - 2025: MSc student Qinqing Li received the **Computer Science Prize for MSc students (Faculty Commendations - A)**.
 
-- 2025: Awarded the **<span style="color: #C0392B;"> Dean of PGR’s Commendation for Excellence in Supervision</span>**, University of Exeter.
+- 2025: Awarded the **<span style="color: red;"> Dean of PGR’s Commendation for Excellence in Supervision</span>**, University of Exeter.
 
 
 ## Current team
