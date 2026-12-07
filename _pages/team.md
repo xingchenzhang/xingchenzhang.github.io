@@ -10,15 +10,15 @@ author_profile: true
 
 I have supervised and co-supervised students at various universities and continue to do so in my current role. I deeply enjoy supporting students' growth and development through my supervision. As Mencius the philosopher said, **attracting talented individuals from all over the world and educating them is one of the greatest joys in life.**
 
-- In 2026, I was awarded the **<span style="color: red;"> Supervisor of the Year Award</span>** in the University of Exeter.
+- 2026: Awarded the **<span style="color: #C0392B;"> Supervisor of the Year Award</span>**, University of Exeter.
 
-- In 2025, I received the **<span style="color: red;"> Dean of PGR’s Commendation for Excellence in Supervision</span>** in the University of Exeter.
+- 2026: PhD student Zixian Zhao received the **Dean of Postgraduate Research’s Commendation for Excellence in Academic Citizenship**.
 
-- In 2026, My PhD student Zixian Zhao received the **Dean of Postgraduate Research’s Commendation for Excellence in Academic Citizenship**.
+- 2026: BSc student Aditya Bhardwaj received the **Computer Science Prize for BSc students (Faculty Commendations - A)**.
 
-- In 2026, My BSc student Aditya Bhardwaj received the **Computer Science Prizes for BSc students (Faculty Commendations - A)**.
+- 2025: MSc student Qinqing Li received the **Computer Science Prize for MSc students (Faculty Commendations - A)**.
 
-- In 2025, My MSc student Qinqing Li received the **Computer Science Prizes for MSc students (Faculty Commendations - A)**.
+- 2025: Awarded the **<span style="color: #C0392B;"> Dean of PGR’s Commendation for Excellence in Supervision</span>**, University of Exeter.
 
 
 ## Current team
