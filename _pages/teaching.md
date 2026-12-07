@@ -28,7 +28,7 @@ author_profile: true
   <img src="/images/teaching/teaching-prompt-engineering-2.jpg" alt="image2" width="400">
 </div>
 
-- **Lecturer**, COMM109Z, Programming with Python (Online MSc course, 2025-2026). I taught this module together with several colleauges. This module was developed from scratch.
+- **Lecturer**, COMM109Z, Programming with Python (Online MSc course, 2025-2026). I taught this module together with several colleagues. This module was developed from scratch.
 
 - **Project Supervisor**, ECM3401, BSc Projects (2024- ) 
 

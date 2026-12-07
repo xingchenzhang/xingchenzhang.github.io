@@ -38,7 +38,7 @@ PhD students (as primary supervisor):
 
 - Ning Wang (2025-). Co-supervisor: Prof. Xujiong Ye
 
-- [Quangao Liu](https://scholar.google.com/citations?user=amE9NlYAAAAJ&hl=zh-CN) (2025- ). Co-supervisor: Prof. Lu Liu
+- [Quangao Liu](https://scholar.google.com/citations?user=amE9NlYAAAAJ&hl=zh-CN) (2025-). Co-supervisor: Prof. Lu Liu
 
 - Yanlong Meng (2026-). Co-supervisor: Dr. Shelley Keating (University of Queensland), Prof. Nicholas Gilson (University of Queensland), Dr. Samantha Van Beurden (Exeter) 
 
@@ -71,7 +71,7 @@ My students have pursued diverse career paths: some have become faculty members 
 
    - Qinqing Li (2025)  
         - Distinction  
-        - Received the **Computer Science Prizes for MSc students (Faculty Commendations - A)**, which is awared to students who have made a significant contribution to the faculty
+        - Received the **Computer Science Prizes for MSc students (Faculty Commendations - A)**, which is awarded to students who have made a significant contribution to the faculty
         - Published a paper titled "[Brain tumor segmentation using multimodal MRI](https://bmva-archive.org.uk/bmvc/2025/assets/workshops/DIFA/Paper_14/paper.pdf)" in BMVC2025 Workshop paper with me 
         - Now a Software Engineer in DeGould  
         
