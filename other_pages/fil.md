@@ -165,7 +165,7 @@ The **Fusion Intelligence Laboratory (FIL)** is led by [Dr. Xingchen Zhang](http
 
 FIL aims to **use machine intelligence and multi-source information fusion to benefit humanity**. The idea of **Fusion Intelligence** was first conceived during Dr. Zhang’s time at **Imperial College London** and was formalised in 2024 when he established FIL at the University of Exeter. Building on this experience, FIL conducts research in machine intelligence, computer vision, and multi-source information fusion.
 
-FIL‘s work has received funding and support from various sources, including the **Royal Society**, the **European Union's Marie Skłodowska-Curie Actions (MSCA)**, **NVIDIA**, **UKRI AI Research Resource (AIRR)**, the **University of Exeter's global partnership funding**, and **joint PhD studentships** with the University of Queensland and Université Paris-Saclay.
+FIL‘s work has received funding and support from various sources, including the **Royal Society**, the **European Union's Marie Skłodowska-Curie Actions (MSCA)**, **NVIDIA**, **UKRI AI Research Resource (AIRR)**, the **University of Exeter's global partnership funding**, and **joint PhD studentship** with the University of Queensland. <!--  and Université Paris-Saclay.-->
 
 </div>
 
@@ -257,7 +257,7 @@ FIL's research covers the following closely connected topics:
           <img src="/images/people/Zhenyue.jpg" alt="Zhenyue">
           <div><strong>Zhenyue Gu</strong></div>
            </a>
-          <div>Funded by Exeter-Paris-Saclay Joint PhD studentship</div>
+          <!-- <div>Funded by Exeter-Paris-Saclay Joint PhD studentship</div> -->
           <div>2026-</div>
       </div>
     </div>
@@ -296,7 +296,7 @@ FIL's research covers the following closely connected topics:
 
 [09/2026] Welcome Zhenyue and Yuan to join FIL as PhD students!
 
-[07/2026] A candidate has been awarded an **University of Exeter - Paris-Saclay PhD scholarship** and will join FIL later this year.
+<!-- [07/2026] A candidate has been awarded an **University of Exeter - Paris-Saclay PhD scholarship** and will join FIL later this year.  -->
 
 [06/2026] One undergraduate student from our lab has been awarded the Faculty Commendation A prize to recognise his contribution to the faculty.
 
