@@ -42,7 +42,7 @@ PhD students (as primary supervisor):
 
 - Yanlong Meng (2026-). Co-supervisor: Dr. Shelley Keating (University of Queensland), Prof. Nicholas Gilson (University of Queensland), Dr. Samantha Van Beurden (Exeter) 
 
-- Yuan Gao (2026-). Co-supervisor: Dr. Hang Dong.
+- Yuan Gao (2026-). Co-supervisor: Dr. Hang Dong
 
 - [Zhenyue Gu](https://scholar.google.com/citations?user=s4FCNVUAAAAJ&hl=en) (2026-). Co-supervisor: Prof. Andrew Howes (Head of the Department of Computer Science)
 
