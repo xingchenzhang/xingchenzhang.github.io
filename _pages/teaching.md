@@ -19,7 +19,7 @@ author_profile: true
 
 - **Module lead and Lecturer**, COMM042 and COMM042J (2025- ), Introduction to Computer Vision. This is a module for MSc students. This module was developed from scratch. Accelerate Module Score from students: **4.54/5**. 
 
-- **Module lead and Lecturer**, COM2013, Data Science Group Project 2 (2024-2025). This is a module for undergraduate (second year) and graduate students.
+- **Module lead and Lecturer**, COM2013, Data Science Group Project 2 (2024-2025). This is a module for undergraduate (second year) students.
 
 - **Lecturer**, COM2017, Introduction to Prompt Engineering (2024-2025; 2025-2026). I taught this module together with Dr. Avon Huxor. This is a module for both BSc and MSc students. This module was developed from scratch. Accelerate Module Score from students: **4.46/5**
 
