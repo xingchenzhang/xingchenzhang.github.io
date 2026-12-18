@@ -90,11 +90,12 @@ author_profile: true
 
 ## Professional Membership
 
+
+- Fellow, BCS
+
 - Senior Member, IEEE
 
 - Member, IET
-
-- Member, BCS
 
 - Member, BMVA
 
