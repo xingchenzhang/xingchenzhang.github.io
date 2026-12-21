@@ -1,6 +1,6 @@
 ---
 permalink: /
-title: "Xingchen Zhang, FBCS, FHEAS, MIEEE"
+title: "Xingchen Zhang, FBCS, FHEA, SMIEEE"
 excerpt: "About me"
 author_profile: true
 redirect_from: 
