@@ -10,7 +10,7 @@ For a full list of my publications, please refer to my [Google Scholar profile](
 
 **Selected Publications**
 
-- Q. Liu, N. Wang, Z. Zhao, **X. Zhang***. ActiveReID: Target-Conditioned Active Viewpoint Optimization for Mobile Robot Person Re-Identification. IEEE Robotics and Automation Letters, 2026.
+- Q. Liu, N. Wang, Z. Zhao, **X. Zhang***. ActiveReID: Target-Conditioned Active Viewpoint Optimization for Mobile Robot Person Re-Identification. IEEE Robotics and Automation Letters, 2026. [[Link]](https://ieeexplore.ieee.org/document/11844239)
 
 - Z. Zhao, A. Howes, **X. Zhang**\*. MultiTaskVIF: Segmentation-oriented visible and infrared image fusion via multi-task learning, IEEE Transactions on Image Processing, vol. 35, pp. 8275 - 8290, 2026. [[Link]](https://ieeexplore.ieee.org/document/11606319)
 
