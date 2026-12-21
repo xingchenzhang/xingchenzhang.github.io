@@ -6,7 +6,7 @@ author_profile: true
 ---
 {% include base_path %}
 
-- 2026: Fellow, the British Computer Society (BCS)
+- 2026: **Fellow**, the British Computer Society (BCS)
 - 2026: **Supervisor of the Year Award**, University of Exeter. [[Exeter website]](https://legacy.exeterguild.com/teachingawards#TA24supervisor)
 - 2026: **World’s Top 2% Scientists – "Career Long" List** ([Stanford University/Elsevier list](https://topscinet.com/))
 - 2023–2026: **World’s Top 2% Scientists – "Single Year" List** ([Stanford University/Elsevier list](https://topscinet.com/))
