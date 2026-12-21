@@ -1,6 +1,6 @@
 ---
 permalink: /
-title: "Xingchen Zhang, SMIEEE, FBCS, FHEA"
+title: "Xingchen Zhang, FBCS, FHEAS, MIEEE"
 excerpt: "About me"
 author_profile: true
 redirect_from: 
@@ -42,7 +42,7 @@ To know more about my research, please visit the  '[Research](https://xingchenzh
 News
 ----
 
-[12/2026] I am delighted to have been elected a Fellow of BCS.
+[12/2026] I have been elected a Fellow of BCS.
 
 [11/2026] I was awarded the **<span style="color: red;">Supervisor of the Year Award (UG)</span>**, University of Exeter. [[Exeter website]](https://legacy.exeterguild.com/teachingawards#TA24supervisor)
 
