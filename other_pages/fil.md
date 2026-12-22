@@ -281,7 +281,7 @@ FIL's research covers the following closely connected topics:
 
 <div class="lab-news-box" markdown="1">
 
-[12/2026] Dr. Xingchen Zhang has been elected a Fellow of BCS.
+[12/2026] Dr. Xingchen Zhang has been elected a **Fellow of BCS**.
 
 [11/2026] Dr. Xingchen Zhang was awarded the **<span style="color: red;">Supervisor of the Year Award (UG)</span>**, University of Exeter.
 
