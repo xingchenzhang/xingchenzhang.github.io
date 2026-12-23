@@ -42,13 +42,13 @@ To know more about my research, please visit the  '[Research](https://xingchenzh
 News
 ----
 
-[12/2026] I have been elected a **Fellow of BCS**.
+[12/2026] I have been elected a **<span style="color: red;">Fellow of BCS</span>**.
 
 [11/2026] I was awarded the **<span style="color: red;">Supervisor of the Year Award (UG)</span>**, University of Exeter. [[Exeter website]](https://legacy.exeterguild.com/teachingawards#TA24supervisor)
 
 [11/2026] Our paper **ActiveReID: Target-Conditioned Active Viewpoint Optimization for Mobile Robot Person Re-Identification** has been accepted by **IEEE Robotics and Automation Letters**. Congratulations to Quangao!
 
-[10/2026] Honored to be listed once again among the **<span style="color: red;">World’s Top 2% Scientists</span>** (Stanford University/Elsevier, 2026). This marks my fourth consecutive inclusion in the **Single Year List**, and I am also delighted to be included for the first time in the **Career Long List**.
+[10/2026] Honored to be listed once again among the **World’s Top 2% Scientists** (Stanford University/Elsevier, 2026). This marks my fourth consecutive inclusion in the **Single Year List**, and I am also delighted to be included for the first time in the **Career Long List**.
 
 [09/2026] I have been elevated to **IEEE Senior Member**.
 
@@ -56,7 +56,7 @@ News
 
 [06/2026] Our paper "[MultiTaskVIF: Segmentation-oriented visible and infrared image fusion via multi-task learning](https://arxiv.org/abs/2505.06665)" has been accepted by **IEEE Transactions on Image Processing**.  Congratulations to Zixian!
 
-[06/2026] I was awarded a **<span style="color: red;">UKRI AIRR Gateway project</span>** as  **<span style="color: red;">PI</span>**. 
+[06/2026] I was awarded a **UKRI AIRR Gateway project** as  **PI**. 
 
 [05/2026] Our paper "[SSVIF: Self-Supervised Segmentation-Oriented Visible and Infrared Image Fusion](https://arxiv.org/abs/2509.22450)" has been accepted by **IEEE Transactions on Image Processing**. Congratulations to Zixian!
 
@@ -70,9 +70,9 @@ News
 
 [01/2026] Welcome Yanlong to join my lab as a PhD student! 
 
-[12/2025] I was awarded a **<span style="color: red;">UKRI AIRR Gateway project</span>** as  **<span style="color: red;">PI</span>**. 
+[12/2025] I was awarded a **UKRI AIRR Gateway project** as  **PI**. 
 
-[12/2025] I was awarded an **<span style="color: red;">Exeter–Université Paris-Saclay Seed Fund Grant</span>** as **<span style="color: red;">PI</span>**. 
+[12/2025] I was awarded an **Exeter–Université Paris-Saclay Seed Fund Grant** as **PI**. 
 
 [10/2025] My new book, [**Intelligence of Fusion: Deep Learning-based Image Fusion**](https://xingchenzhang.github.io/imagefusionbook/), is now freely available for download. 
 
